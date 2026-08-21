@@ -1,0 +1,11 @@
+[package]
+name = "ep09_rust_with_c_library"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "ep09_rust_with_c_library"
+crate-type = ["cdylib", "rlib"]
+
+[build-dependencies]
+cc = "1"

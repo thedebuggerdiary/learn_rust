@@ -2,7 +2,7 @@
 
 A YouTube video series by **The Debugger Diary** that teaches Rust from the ground up, targeting developers who already know at least one language and want to learn Rust quickly.
 
-You will learn variables and ownership, functions and closures, structs and enums, collections, error handling, and finish with a practical introduction to writing real-world Rust with traits, generics, and async.
+You will learn variables and ownership, functions and closures, structs and enums, collections, error handling, and a practical introduction to real-world Rust with traits, generics, and async. From there the series goes further: how Rust stacks up against C++, how to call into a C library and into Python from Rust (and back), the advanced tools reserved for library authors — lifetimes, smart pointers, `unsafe` — and a tour of the standard library modules the earlier episodes didn't reach.
 
 ---
 
@@ -27,6 +27,11 @@ No prior Rust knowledge needed. Basic programming experience in any language is 
 | 5 | [ep05_collections_and_iterators](ep05_collections_and_iterators/) | Collections & Iterators |
 | 6 | [ep06_error_handling](ep06_error_handling/) | Error Handling with Result & Option |
 | 7 | [ep07_real_world_rust](ep07_real_world_rust/) | Real-World Rust: Traits, Generics & Async |
+| 8 | [ep08_rust_vs_cpp](ep08_rust_vs_cpp/) | Rust vs C++: A Systems Language Comparison |
+| 9 | [ep09_rust_with_c_library](ep09_rust_with_c_library/) | Rust with a C Library: FFI and the C ABI |
+| 10 | [ep10_rust_with_python](ep10_rust_with_python/) | Rust with Python: Extension Modules with PyO3 |
+| 11 | [ep11_advanced_rust_topics](ep11_advanced_rust_topics/) | Advanced Rust: Lifetimes, Smart Pointers & Unsafe |
+| 12 | [ep12_rust_standard_library](ep12_rust_standard_library/) | The Rust Standard Library: A Tour |
 
 ---
 
@@ -85,6 +90,30 @@ Or build and run the binary separately:
 ```bash
 cargo build --release
 ./target/release/hello_world
+```
+
+### C compiler (for Episode 9)
+
+Rust's FFI episode links against a small C library, so you need a C toolchain:
+
+- **Linux:** `sudo apt install build-essential` (or your distro's equivalent)
+- **macOS:** `xcode-select --install`
+- **Windows:** install the "Desktop development with C++" workload from the [Visual Studio Build Tools](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio) installer
+
+Verify:
+```bash
+gcc --version
+```
+
+### Python and maturin (for Episode 10)
+
+Episode 10 builds a PyO3 extension module, published to Python with [maturin](https://www.maturin.rs/):
+
+```bash
+python --version
+# Python 3.8 or newer
+pip install maturin
+maturin --version
 ```
 
 ### Marp (for slides)

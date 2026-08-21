@@ -419,3 +419,4 @@ After this series, explore these directions:
 - docs.rs/clap — CLI argument parsing
 - blessed.rs — community-curated list of recommended crates by category
 - github.com/rust-lang/rustlings — hands-on exercises for all topics in this series
+- Episode 8: Rust vs C++ — ownership vs. RAII, borrow checker vs. smart pointers, undefined behavior, and how the tooling compares

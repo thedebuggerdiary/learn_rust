@@ -276,7 +276,7 @@ Resources: **The Rust Book** (doc.rust-lang.org/book), **Rustlings** (github.com
 
 ---
 
-# Key Takeaways — Series Wrap-Up
+# Key Takeaways
 
 - **Traits** define shared behaviour — like interfaces, but more powerful
 - **Generics** + trait bounds: write once, use for any compatible type
@@ -286,16 +286,15 @@ Resources: **The Rust Book** (doc.rust-lang.org/book), **Rustlings** (github.com
 
 ---
 
-# The Debugger Diary — Keep Building.
+# What's Next — Episode 8
 
-You now know:
-✓ Ownership & borrowing
-✓ Structs, enums, pattern matching
-✓ Collections & iterators
-✓ Error handling with `Result`
-✓ Traits, generics, async, serde
+**Rust vs C++**
 
-**What to build next:** a CLI tool with `clap`, a REST API with `axum`, or a real-time app with WebSockets.
+- Ownership vs. RAII — who frees the memory, and when
+- The borrow checker vs. `unique_ptr`/`shared_ptr` discipline
+- Undefined behavior in C++ vs. a compile error in Rust
+- Zero-cost abstractions in both languages — where the performance parity actually holds
+- Tooling: Cargo vs. CMake/vcpkg, `Result` vs. exceptions
 
 **The Debugger Diary** — Rust from Scratch
 _"Understand the tools, not just the syntax."_
